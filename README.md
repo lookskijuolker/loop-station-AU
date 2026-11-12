@@ -40,6 +40,10 @@ haven't been tested on the target machine yet:
 
 To install and use it, see **[INSTALL.md](INSTALL.md)**.
 
+Building another plugin for this Mac? Start with
+**[PLUGIN_DEV_REFERENCE.md](PLUGIN_DEV_REFERENCE.md)**: the build recipe, the system's
+quirks, and the troubleshooting already done.
+
 | | |
 |---|---|
 | Format | AUv2 `.component`, type `aumf` (MIDI-controlled effect), subtype `Lsl1`, manufacturer `Lsau` |
